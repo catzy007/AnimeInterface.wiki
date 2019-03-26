@@ -9,7 +9,7 @@ Here i'm using lubuntu and lxterminal as example
 
 Type=Application
 
-Exec=lxterminal -e /bin/bash -c "/home/catzy/Ngoprek/AnimeInterface/build/Aiface"
+Exec=lxterminal -e /bin/bash -c "cd /your/path/to/AnimeInterface/build && ./Aiface"
 
 ```
 * Then reboot your system
@@ -20,7 +20,7 @@ Exec=lxterminal -e /bin/bash -c "/home/catzy/Ngoprek/AnimeInterface/build/Aiface
 
 Type=Application
 
-Exec=/bin/bash -c "/home/catzy/Ngoprek/AnimeInterface/build/Aiface"
+Exec=/bin/bash -c "cd /your/path/to/AnimeInterface/build && ./Aiface"
 ```
 
 #### Or simply just disable `moduleTele` in source code!

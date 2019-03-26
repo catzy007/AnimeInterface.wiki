@@ -10,7 +10,6 @@ Here i'm using lubuntu and lxterminal as example
 Type=Application
 
 Exec=lxterminal -e /bin/bash -c "cd /your/path/to/AnimeInterface/build && ./Aiface"
-
 ```
 * Then reboot your system
 * You'll be asked for phone number for telegram authentication and authentication key

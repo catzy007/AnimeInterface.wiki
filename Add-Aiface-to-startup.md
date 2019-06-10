@@ -19,7 +19,7 @@ Exec=lxterminal -e /bin/bash -c "cd /your/path/to/AnimeInterface/build && ./modu
 
 Type=Application
 
-Exec=/bin/bash -c "cd /your/path/to/AnimeInterface/build && ./Aiface"
+Exec=/bin/bash -c "cd /your/path/to/AnimeInterface/build && ./moduleLauncher"
 ```
 
 #### Or simply just disable `moduleTele` in source code!
